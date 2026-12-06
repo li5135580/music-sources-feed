@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:30:40+0800",
+ "generated_at": "2026-12-07T00:29:57+0800",
  "test_songs": [
   "晴天 周杰伦",
   "坠落 蔡健雅"
@@ -16,14 +16,14 @@
    "title_field": "song",
    "artist_field": "singer",
    "url_path": "data.music",
-   "score": 48,
+   "score": 52,
    "quality": "疑似试听",
-   "latency_s": 2.65,
+   "latency_s": 1.84,
    "detail": {
     "search": "ok",
     "first": "晴天",
     "bytes": 960887,
-    "latency_s": 2.65,
+    "latency_s": 1.84,
     "used": "晴天"
    },
    "evidence": [
@@ -34,7 +34,7 @@
     "guoyue2010/lxmusic-:lxmusic--main/V2603_latest/良好-支持至少两平台FLAC/lx-玉宁熙 v1.1.5 需自行配置.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "haitangw_kw",
@@ -47,12 +47,12 @@
    "title_field": "",
    "artist_field": "",
    "url_path": "",
-   "score": 88,
+   "score": 87,
    "quality": "320k",
-   "latency_s": 0.39,
+   "latency_s": 0.58,
    "detail": {
     "bytes": 10792943,
-    "latency_s": 0.39,
+    "latency_s": 0.58,
     "used": ""
    },
    "evidence": [
@@ -63,7 +63,7 @@
     "guoyue2010/lxmusic-:lxmusic--main/V2603_latest/优质-支持四平台FLAC/全豆要(聚合音源)/全豆要-聚合音源 v3.0.0 TSS解密版.js"
    ],
    "enabled": true,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "nxinxz_kw",
@@ -76,12 +76,12 @@
    "title_field": "",
    "artist_field": "",
    "url_path": "",
-   "score": 57,
+   "score": 59,
    "quality": "疑似试听",
-   "latency_s": 1.15,
+   "latency_s": 0.83,
    "detail": {
     "bytes": 76766,
-    "latency_s": 1.15,
+    "latency_s": 0.83,
     "used": ""
    },
    "evidence": [
@@ -92,7 +92,7 @@
     "guoyue2010/lxmusic-:lxmusic--main/V2603_latest/优质-支持四平台FLAC/全豆要(聚合音源)/全豆要-聚合音源 v3.0.0 TSS解密版.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "oiapi_kuwo",
@@ -117,7 +117,7 @@
     "Qian-Ning/LX-Music-Source:LX-Music-Source-main/溯音音源 v1.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "bugpk_163",
@@ -130,14 +130,10 @@
    "title_field": "",
    "artist_field": "",
    "url_path": "url",
-   "score": 51,
-   "quality": "疑似试听",
-   "latency_s": 2.12,
-   "detail": {
-    "bytes": 0,
-    "latency_s": 2.12,
-    "used": ""
-   },
+   "score": 20,
+   "quality": "",
+   "latency_s": null,
+   "detail": {},
    "evidence": [
     "Macrohard0001/lx-ikun-music-sources:lx-ikun-music-sources-main/V260809/推荐/墨澜聚合音源 v2.0.0.js",
     "Macrohard0001/lx-ikun-music-sources:lx-ikun-music-sources-main/V260810/推荐/墨澜聚合音源 v2.0.0.js",
@@ -146,7 +142,7 @@
     "guoyue2010/lxmusic-:lxmusic--main/V260817/其他/星澜.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "meting_netease",
@@ -169,7 +165,7 @@
     "xzh767/lxmusic-source-all:lxmusic-source-all-main/屿溪终章修复V1.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "gdstudio",
@@ -194,7 +190,7 @@
     "Macrohard0001/lx-ikun-music-sources:lx-ikun-music-sources-main/V260318/优质-支持四平台FLAC/全豆要-聚合音源 v4.1 TSS解密版,兼容性处理，.js"
    ],
    "enabled": false,
-   "checked_at": "2026-12-06T12:30:40+0800"
+   "checked_at": "2026-12-07T00:29:57+0800"
   },
   {
    "name": "lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0",
@@ -211,7 +207,7 @@
    "evidence": [
     "7878gyc/gdstudio-lx-source:gdstudio-lx-source-main/洛雪音乐自定义音源-基于GD音乐台-v1.0.0.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:Script",
@@ -225,7 +221,7 @@
    "evidence": [
     "ZhonX07/lx-music-source-netease:lx-music-source-netease-main/Script.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:karpov-lx-source.user.template",
@@ -239,7 +235,7 @@
    "evidence": [
     "Scotlight/lx-music-source-gateway:lx-music-source-gateway-main/src/karpov-lx-source.user.template.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:Huibq_lxmusic源",
@@ -259,7 +255,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/Huibq_lxmusic源.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:ikun-source",
@@ -280,7 +276,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/ikun-source.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:monster",
@@ -289,7 +285,7 @@
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "http://kw-er.kuwo.cn/7deb354cf7555126603201c8d3cadc06/6b14e4f9/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
+   "sandbox_url": "http://kw-er.kuwo.cn/85438d2d49d36d626c8d3658ba691d6d/6b158d8d/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
    "sandbox_sources": [
     "kw",
     "kg",
@@ -300,7 +296,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/monster.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:sixyin-music-source-v1.2.1-encrypt",
@@ -314,7 +310,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/sixyin-music-source-v1.2.1-encrypt.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:小熊猫音源1.1.2",
@@ -334,7 +330,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/小熊猫音源1.1.2.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:無名v0.0.3",
@@ -348,7 +344,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/無名v0.0.3.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:聚合API接口",
@@ -362,7 +358,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/聚合API接口.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:肥猫不肥",
@@ -383,7 +379,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/肥猫不肥.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:至尊源",
@@ -404,7 +400,7 @@
    "evidence": [
     "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/至尊源.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:lx-source-script",
@@ -424,7 +420,7 @@
    "evidence": [
     "ZxwyWebSite/lx-script:lx-script-main/dist/lx-source-script.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:index",
@@ -438,7 +434,7 @@
    "evidence": [
     "ZxwyWebSite/lx-script:lx-script-main/src/index.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:lx",
@@ -452,7 +448,7 @@
    "evidence": [
     "ZxwyWebSite/lx-script:lx-script-main/src/lx.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:lx-custom-source",
@@ -466,28 +462,7 @@
    "evidence": [
     "ZxwyWebSite/lx-source:lx-source-main/src/server/public/lx-custom-source.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
-  },
-  {
-   "name": "lx:MusicDownloader",
-   "platform": "lxscript",
-   "pattern": "lxscript",
-   "enabled": false,
-   "score": 0,
-   "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": [
-    "kw",
-    "kg",
-    "tx",
-    "wy",
-    "mg",
-    "local"
-   ],
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/MusicDownloader.js"
-   ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
    "name": "lx:huibq",
@@ -505,12 +480,12 @@
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/huibq.js"
+    "fengyvle/yyt-music-sources:yyt-music-sources-main/huibq.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:ikun_latest",
+   "name": "lx:ikun",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
@@ -519,18 +494,16 @@
    "sandbox_url": "",
    "sandbox_sources": [
     "kw",
-    "kg",
-    "tx",
     "wy",
-    "mg"
+    "git"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/ikun_latest.js"
+    "fengyvle/yyt-music-sources:yyt-music-sources-main/ikun.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:ikun音源（中国香港服务器）v1.0.1",
+   "name": "lx:juhe",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
@@ -539,18 +512,18 @@
    "sandbox_url": "",
    "sandbox_sources": [
     "kw",
-    "kg",
-    "tx",
     "wy",
+    "tx",
+    "kg",
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/ikun音源（中国香港服务器）v1.0.1.js"
+    "fengyvle/yyt-music-sources:yyt-music-sources-main/juhe.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:lx-music-source V3.0",
+   "name": "lx:sixyin",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
@@ -559,166 +532,209 @@
    "sandbox_url": "",
    "sandbox_sources": null,
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/lx-music-source V3.0.js"
+    "fengyvle/yyt-music-sources:yyt-music-sources-main/sixyin.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:nya",
+   "name": "lx:杰翔音乐源-2.3.0",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2899488680&vkey=D9DC2E72D781AC4DFF3DA83E339BCF1E7B193D0A2FB67C7C48",
    "sandbox_sources": [
-    "kw",
-    "kg",
     "tx",
     "wy",
+    "kw",
+    "kg",
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/nya.js"
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.3.0.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:sixyin1.2.1",
+   "name": "lx:杰翔音乐源-2.4.0",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": null,
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/sixyin1.2.1.js"
-   ],
-   "checked_at": "2026-12-06T12:32:49+0800"
-  },
-  {
-   "name": "lx:zhizun",
-   "platform": "lxscript",
-   "pattern": "lxscript",
-   "enabled": false,
-   "score": 0,
-   "sandbox_ok": false,
-   "sandbox_url": "",
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=5747843957&vkey=6832330C73064A039002C860000F880C9581FB6F13FCDD7B99",
    "sandbox_sources": [
-    "kw",
-    "kg",
     "tx",
     "wy",
-    "mg",
-    "local"
-   ],
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/zhizun.js"
-   ],
-   "checked_at": "2026-12-06T12:32:49+0800"
-  },
-  {
-   "name": "lx:公众号音源2",
-   "platform": "lxscript",
-   "pattern": "lxscript",
-   "enabled": false,
-   "score": 0,
-   "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": null,
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/公众号音源2.js"
-   ],
-   "checked_at": "2026-12-06T12:32:49+0800"
-  },
-  {
-   "name": "lx:小熊猫v1.1.1",
-   "platform": "lxscript",
-   "pattern": "lxscript",
-   "enabled": false,
-   "score": 0,
-   "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": [
     "kw",
     "kg",
-    "tx",
-    "wy",
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/小熊猫v1.1.1.js"
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.0.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:废材公社 内部源",
+   "name": "lx:杰翔音乐源-2.4.1",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=298467508&vkey=D143F34A8CE941324D85B7A1FEEA96BF3E0EB5508778047F84C",
    "sandbox_sources": [
-    "kw",
-    "kg",
     "tx",
     "wy",
+    "kw",
+    "kg",
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/废材公社 内部源.js"
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.1.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:梓澄公益音源二代v1.2.3.4.5",
+   "name": "lx:杰翔音乐源-2.4.2",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=653160788&vkey=C8FB0D2C5ECCF74118FEAA801A60D61B96DE828D98278EAFA41",
    "sandbox_sources": [
-    "kw",
-    "kg",
     "tx",
     "wy",
+    "kw",
+    "kg",
     "mg"
    ],
    "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/梓澄公益音源二代v1.2.3.4.5.js"
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.2.js"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:聚合API V3(by lerd)",
+   "name": "lx:杰翔音乐源-2.4.4",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": null,
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/聚合API V3(by lerd).js"
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=4568308066&vkey=584EF45D7B1E857229185B61A9F4F71552AED828CA6CBAAEA7",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.4.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
   },
   {
-   "name": "lx:聚合API接口(decrypt)",
+   "name": "lx:杰翔音乐源-2.4.5",
    "platform": "lxscript",
    "pattern": "lxscript",
    "enabled": false,
    "score": 0,
    "sandbox_ok": false,
-   "sandbox_url": "",
-   "sandbox_sources": null,
-   "evidence": [
-    "a97083435/lxmusic-source:lxmusic-source-main/聚合API接口(decrypt).js"
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=3371870212&vkey=14D4426FEEA142082A6A1FB51CD0DE3923BE46B8A74C09D42E",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
    ],
-   "checked_at": "2026-12-06T12:32:49+0800"
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.5.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
+  },
+  {
+   "name": "lx:杰翔音乐源-2.4.6",
+   "platform": "lxscript",
+   "pattern": "lxscript",
+   "enabled": false,
+   "score": 0,
+   "sandbox_ok": false,
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2825306132&vkey=4F04F767B19A7EE14D17343049F6CF41044B352D9122517594",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
+   ],
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.6.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
+  },
+  {
+   "name": "lx:杰翔音乐源-2.4.7",
+   "platform": "lxscript",
+   "pattern": "lxscript",
+   "enabled": false,
+   "score": 0,
+   "sandbox_ok": false,
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8172523590&vkey=EB6D838FF0A6D5514B402AF11639E759BF726DF55C5CA08BC7",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
+   ],
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/历史版本/杰翔音乐源-2.4.7.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
+  },
+  {
+   "name": "lx:杰翔音乐源-2.4.3",
+   "platform": "lxscript",
+   "pattern": "lxscript",
+   "enabled": false,
+   "score": 0,
+   "sandbox_ok": false,
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=5182707496&vkey=4CB846B11BDA798C5B35D9B7C1655157B3968FB47A9D99118B",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
+   ],
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/杰翔音乐源-2.4.3.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
+  },
+  {
+   "name": "lx:杰翔音乐源",
+   "platform": "lxscript",
+   "pattern": "lxscript",
+   "enabled": false,
+   "score": 0,
+   "sandbox_ok": false,
+   "sandbox_url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8868283386&vkey=B022BE0C8574EB44F4FEF1976A63F2739F77174DE930335611",
+   "sandbox_sources": [
+    "tx",
+    "wy",
+    "kw",
+    "kg",
+    "mg"
+   ],
+   "evidence": [
+    "haonanren118/jiexiang-Music-Source:jiexiang-Music-Source-main/杰翔音乐源.js"
+   ],
+   "checked_at": "2026-12-07T00:31:14+0800"
   }
  ]
 }
