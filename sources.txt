@@ -1,13 +1,13 @@
-# 音源实测榜 2026-12-06T01:08:34+0800(score>=60 启用)
-[ 51] off qq       yuafeng_qq       疑似试听  2.14s
-[ 88] ON  kuwo     haitangw_kw      320k  0.45s
-[ 85] ON  kuwo     nxinxz_kw        320k  0.91s
+# 音源实测榜 2026-12-06T12:30:40+0800(score>=60 启用)
+[ 48] off qq       yuafeng_qq       疑似试听  2.65s
+[ 88] ON  kuwo     haitangw_kw      320k  0.39s
+[ 57] off kuwo     nxinxz_kw        疑似试听  1.15s
 [  0] off kuwo     oiapi_kuwo             Nones
-[ 72] ON  netease  gdstudio         320k  4.88s
-[ 45] off netease  bugpk_163        疑似试听  5.49s
+[ 51] off netease  bugpk_163        疑似试听  2.12s
 [  0] off netease  meting_netease         Nones
-[  0] off lxscript lx:Script              Nones
+[  0] off netease  gdstudio               Nones
 [  0] off lxscript lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0       Nones
+[  0] off lxscript lx:Script              Nones
 [  0] off lxscript lx:karpov-lx-source.user.template       Nones
 [  0] off lxscript lx:Huibq_lxmusic源       Nones
 [  0] off lxscript lx:ikun-source         Nones
@@ -22,12 +22,6 @@
 [  0] off lxscript lx:index               Nones
 [  0] off lxscript lx:lx                  Nones
 [  0] off lxscript lx:lx-custom-source       Nones
-[  0] off lxscript lx:huibq               Nones
-[  0] off lxscript lx:ikun                Nones
-[  0] off lxscript lx:juhe                Nones
-[  0] off lxscript lx:sixyin              Nones
-[  0] off lxscript lx:juhe                Nones
-[  0] off lxscript lx:LXMUSIC             Nones
 [  0] off lxscript lx:MusicDownloader       Nones
 [  0] off lxscript lx:huibq               Nones
 [  0] off lxscript lx:ikun_latest         Nones
@@ -36,3 +30,9 @@
 [  0] off lxscript lx:nya                 Nones
 [  0] off lxscript lx:sixyin1.2.1         Nones
 [  0] off lxscript lx:zhizun              Nones
+[  0] off lxscript lx:公众号音源2              Nones
+[  0] off lxscript lx:小熊猫v1.1.1           Nones
+[  0] off lxscript lx:废材公社 内部源            Nones
+[  0] off lxscript lx:梓澄公益音源二代v1.2.3.4.5       Nones
+[  0] off lxscript lx:聚合API V3(by lerd)       Nones
+[  0] off lxscript lx:聚合API接口(decrypt)       Nones
