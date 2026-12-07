@@ -47,11 +47,6 @@
   "error": "load: [WY:ENV] 本脚本需要 LX Music 桌面版的自定义源环境",
   "requests": []
  },
- "Scotlight/lx-music-source-gateway:lx-music-source-gateway-main/src/karpov-lx-source.user.template.js": {
-  "ok": false,
-  "error": "load: __GDSTUDIO_CONFIG__ is not defined",
-  "requests": []
- },
  "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/Huibq_lxmusic源.js": {
   "ok": false,
   "inited": {
@@ -318,7 +313,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "kw",
-  "url": "http://kw-er.kuwo.cn/85438d2d49d36d626c8d3658ba691d6d/6b158d8d/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
+  "url": "http://kw-er.kuwo.cn/a232d7f09b1add986261bb9bf921e0bd/6b163ab2/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
   "alive": {
    "alive": true,
    "status": 206,
@@ -724,6 +719,11 @@
   "urlSource": null,
   "url": null,
   "error": "no url"
+ },
+ "Scotlight/lx-music-source-gateway:lx-music-source-gateway-main/src/karpov-lx-source.user.template.js": {
+  "ok": false,
+  "error": "load: __GDSTUDIO_CONFIG__ is not defined",
+  "requests": []
  },
  "ZxwyWebSite/lx-script:lx-script-main/dist/lx-source-script.js": {
   "ok": false,
@@ -1218,7 +1218,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2899488680&vkey=D9DC2E72D781AC4DFF3DA83E339BCF1E7B193D0A2FB67C7C48C15DDFC92517C9A4C709FD8107149F56F95F3EE43C01DDD14C6A9D6B8392F1__v215df34bc&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=1265689740&vkey=4F88FB690B2998BAD4E4C289055455BB3C16DF84C395B6CE7DF5299F5E10AC96B2E7F4E1AC0B4E191079468E6961492EF0F83ADCDB33CA56__v2154cf08c&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1346,7 +1346,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=5747843957&vkey=6832330C73064A039002C860000F880C9581FB6F13FCDD7B997B2E0664682ED1A114A1CB2D890112447A82DAE4B00D95170CBB32E5FDB18A__v215024f21&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=6127683046&vkey=546C39E02DCF4EE41DB198711A8B47E7B44B336525A08854FF95EE6ED5CF07BFCE52F3596114A9B877C4E0AA6D5634107663418D3C203F6C__v2b9ab50d&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1472,7 +1472,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=298467508&vkey=D143F34A8CE941324D85B7A1FEEA96BF3E0EB5508778047F84CB86BB232DE008CA465DC7532F554992050D67E964CFECF598ADE500524CE6__v215024f21&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=6585194680&vkey=9E586EB9CCF23A0B549298070B4CB612265B948719833336530F0A59A150DBFE82F8D783D6FC7D3DE2BF036655A9DFB555D9CBFDD6587B2D__v2b9abbdf&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1594,7 +1594,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=653160788&vkey=C8FB0D2C5ECCF74118FEAA801A60D61B96DE828D98278EAFA41587B54117A44CA6DA34F785D677C3DF29228F7B49B47C27CF5EA8D8D3D8DA__v2b9ab454&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2113844310&vkey=3B3021BD35B529819606522AB56D784D04F52EB6BFBA7C26E89A117955F32501BABED7BDB5A854021A0DBF4150D54F7025B9458298E39A5E__v215df32e9&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1716,7 +1716,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=4568308066&vkey=584EF45D7B1E857229185B61A9F4F71552AED828CA6CBAAEA7BDC9DB37ED456E7A4F6392F733263AE88A3C17252DD8643727B780C9863329__v2b9abbac&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8725448448&vkey=B87CD5A9712FE4247090AB3056E8D8631ECE2E61F9DCCC4C0EE16A42E00CA1386230DB7E5AC249541C793592A403303B8CC7200B584DA7D6__v2b9abba8&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1838,7 +1838,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=3371870212&vkey=14D4426FEEA142082A6A1FB51CD0DE3923BE46B8A74C09D42E4B0A6A61630E6C729EC6A9072E57AE76488F1D4FCFECF625BC59824DA85380__v21e2a1f1b&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=4412189590&vkey=BF6B1A73529E2F0634FE64829D6E6EED86B44714D184402D0EF8844927F75EACCBEB87396AD04D4AEA45038A087C8A0E8152BF6E9BBCDF78__v2b9abbcc&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -1960,7 +1960,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2825306132&vkey=4F04F767B19A7EE14D17343049F6CF41044B352D9122517594B8A00786AD522CE629B1F4D0CF9D4A4904DCFDEEE0D13BA3F6FE24F097B622__v2b9abb9c&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=9677957299&vkey=40567BE18BCB782F3097AF56C3ED87C7337ECEDD38F5FB3AB8A90A01A82A2B790A12C959A2CCF3CDDB0AC232B3C37B9DD6C853C8B62C6386__v2b9327e3&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -2082,7 +2082,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8172523590&vkey=EB6D838FF0A6D5514B402AF11639E759BF726DF55C5CA08BC7CB3139A647A49870535693B7E6A8814EAEC1795923F6F4E1CFD2460D499E66__v215df34bc&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=2001297188&vkey=DEBC309B11E67D34BB98E0270D23627C3A47BB984540C76F1BD08A6FE4428923FD70475D20313780C28F65FB0921199117BCA2EF90330D39__v2b9abc13&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -2204,7 +2204,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=5182707496&vkey=4CB846B11BDA798C5B35D9B7C1655157B3968FB47A9D99118B53F54B5404F336E668D5D9104142C681A08F8BCF91FED09303C374936F82E2__v215024f21&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8807515084&vkey=E0FFA53AEEE86C9A3D328A330EBA2D6BB63C545CA0A4AC2695797BA0139D05215F4614A458853A5A5A273DFAC6893AA83E6ABF7585E615C2__v2b9a8984&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
@@ -2326,7 +2326,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "tx",
-  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=8868283386&vkey=B022BE0C8574EB44F4FEF1976A63F2739F77174DE93033561119906BDF427E80D8E5DA236CFDB527D436B51B7E2CEB14778AF8B9A4B8500D__v2b9323c2&uin=&fromtag=123052&API=ly.aa.cab",
+  "url": "http://aqqmusic.tc.qq.com/RS02062VCVkH3Hm4wk.mp3?guid=3506549272&vkey=D1D84CFD30CDD094EB1D410903BA4583DE99C5BD974967203224E31E03CE4ABD4C487912175C3BAB0EE89D81FD5050FCA635073A3A9CBED3__v2b9abbb9&uin=&fromtag=123052&API=ly.aa.cab",
   "alive": {
    "alive": true,
    "status": 206,
