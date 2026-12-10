@@ -1,4 +1,9 @@
 {
+ "ZhonX07/lx-music-source-netease:lx-music-source-netease-main/Script.js": {
+  "ok": false,
+  "error": "load: [WY:ENV] 本脚本需要 LX Music 桌面版的自定义源环境",
+  "requests": []
+ },
  "7878gyc/gdstudio-lx-source:gdstudio-lx-source-main/洛雪音乐自定义音源-基于GD音乐台-v1.0.0.js": {
   "ok": false,
   "inited": {
@@ -41,11 +46,6 @@
   "urlSource": null,
   "url": null,
   "error": "no url"
- },
- "ZhonX07/lx-music-source-netease:lx-music-source-netease-main/Script.js": {
-  "ok": false,
-  "error": "load: [WY:ENV] 本脚本需要 LX Music 桌面版的自定义源环境",
-  "requests": []
  },
  "Scotlight/lx-music-source-gateway:lx-music-source-gateway-main/src/karpov-lx-source.user.template.js": {
   "ok": false,
@@ -318,7 +318,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "kw",
-  "url": "http://kw-er.kuwo.cn/ef4eddf412485ac98426715fefee9b08/6b1a2f13/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
+  "url": "http://kw-er.kuwo.cn/71912e704759246da8132fe47e89a7c3/6b1adf64/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
   "alive": {
    "alive": true,
    "status": 206,
@@ -725,6 +725,34 @@
   "url": null,
   "error": "no url"
  },
+ "ZxwyWebSite/lx-script:lx-script-main/dist/lx-source-script.js": {
+  "ok": false,
+  "inited": null,
+  "sources": [
+   "kw",
+   "wy",
+   "tx",
+   "kg",
+   "mg"
+  ],
+  "actions": [],
+  "requests": [],
+  "searchSource": null,
+  "searchCount": 0,
+  "urlSource": null,
+  "url": null,
+  "error": "no url"
+ },
+ "ZxwyWebSite/lx-script:lx-script-main/src/index.js": {
+  "ok": false,
+  "error": "load: Cannot use import statement outside a module",
+  "requests": []
+ },
+ "ZxwyWebSite/lx-script:lx-script-main/src/lx.js": {
+  "ok": false,
+  "error": "load: Unexpected token 'export'",
+  "requests": []
+ },
  "ZxwyWebSite/lx-source:lx-source-main/src/server/public/lx-custom-source.js": {
   "ok": false,
   "inited": {
@@ -751,14 +779,74 @@
   "url": null,
   "error": "no url"
  },
- "ZxwyWebSite/lx-source:lx-source-main/src/server/public/lx-source-script.js": {
+ "fengyvle/yyt-music-sources:yyt-music-sources-main/huibq.js": {
   "ok": false,
-  "inited": null,
+  "inited": {
+   "status": true,
+   "openDevTools": false,
+   "sources": {
+    "kw": {
+     "name": "kw",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k"
+     ]
+    },
+    "kg": {
+     "name": "kg",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k"
+     ]
+    },
+    "tx": {
+     "name": "tx",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k"
+     ]
+    },
+    "wy": {
+     "name": "wy",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k"
+     ]
+    },
+    "mg": {
+     "name": "mg",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k"
+     ]
+    }
+   }
+  },
   "sources": [
    "kw",
-   "wy",
-   "tx",
    "kg",
+   "tx",
+   "wy",
    "mg"
   ],
   "actions": [],
@@ -769,14 +857,85 @@
   "url": null,
   "error": "no url"
  },
- "ZxwyWebSite/lx-script:lx-script-main/src/index.js": {
+ "fengyvle/yyt-music-sources:yyt-music-sources-main/ikun.js": {
   "ok": false,
-  "error": "load: Cannot use import statement outside a module",
-  "requests": []
+  "inited": {
+   "status": true,
+   "openDevTools": false,
+   "sources": {
+    "kw": {
+     "name": "kw",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k",
+      "flac",
+      "flac24bit",
+      "hires"
+     ]
+    },
+    "wy": {
+     "name": "wy",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k",
+      "flac",
+      "flac24bit",
+      "hires",
+      "atmos",
+      "master"
+     ]
+    },
+    "git": {
+     "name": "git",
+     "type": "music",
+     "actions": [
+      "musicUrl"
+     ],
+     "qualitys": [
+      "128k",
+      "320k",
+      "flac"
+     ]
+    }
+   }
+  },
+  "sources": [
+   "kw",
+   "wy",
+   "git"
+  ],
+  "actions": [],
+  "requests": [
+   {
+    "method": "GET",
+    "url": "https://api.ikunshare.com/script/lxmusic?key=&checkUpdate=74a88a1d1ae53cf3cb2889e70aed3d6e",
+    "headers": [
+     "Content-Type",
+     "User-Agent"
+    ]
+   }
+  ],
+  "searchSource": null,
+  "searchCount": 0,
+  "urlSource": null,
+  "url": null,
+  "error": "no url"
  },
- "ZxwyWebSite/lx-script:lx-script-main/src/lx.js": {
+ "fengyvle/yyt-music-sources:yyt-music-sources-main/juhe.js": {
   "ok": false,
-  "error": "load: Unexpected token 'export'",
+  "error": "沙箱超时"
+ },
+ "fengyvle/yyt-music-sources:yyt-music-sources-main/sixyin.js": {
+  "ok": false,
+  "error": "load: 当前客户端不支持，请更新至最新版本！",
   "requests": []
  },
  "a97083435/lxmusic-source:lxmusic-source-main/MusicDownloader.js": {
@@ -1528,288 +1687,5 @@
   "urlSource": null,
   "url": null,
   "error": "no url"
- },
- "a97083435/lxmusic-source:lxmusic-source-main/废材公社 内部源.js": {
-  "ok": false,
-  "inited": {
-   "status": true,
-   "openDevTools": false,
-   "sources": {
-    "kw": {
-     "name": "酷我音乐",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k",
-      "320k"
-     ]
-    },
-    "kg": {
-     "name": "酷狗音乐",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "tx": {
-     "name": "企鹅音乐",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "wy": {
-     "name": "网易音乐",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "mg": {
-     "name": "咪咕音乐",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    }
-   }
-  },
-  "sources": [
-   "kw",
-   "kg",
-   "tx",
-   "wy",
-   "mg"
-  ],
-  "actions": [],
-  "requests": [
-   {
-    "method": "GET",
-    "url": "https://api.leobba.cn/lxmusic/lx-music-source/package.json",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "https://api.leobba.cn/lxmusic/lx-music-source/package.json",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "https://api.leobba.cn/lxmusic/lx-music-source/package.json",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "http://www.kuwo.cn/",
-    "headers": [
-     "User-Agent",
-     "Referer"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://h5s.kuwo.cn/www/kw-www/dcc6cd7.js",
-    "headers": [
-     "User-Agent",
-     "Referer"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "http://www.kuwo.cn/api/v1/www/music/playUrl?mid=228908&type=music&br=320kmp3",
-    "headers": [
-     "User-Agent",
-     "Referer",
-     "Secret",
-     "cookie"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "http://www.kuwo.cn/api/v1/www/music/playUrl?mid=228908&type=music&br=128kmp3",
-    "headers": [
-     "User-Agent",
-     "Referer",
-     "Secret",
-     "cookie"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "http://www.kuwo.cn/api/v1/www/music/playUrl?mid=228908&type=music&br=undefined",
-    "headers": [
-     "User-Agent",
-     "Referer",
-     "Secret",
-     "cookie"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://wwwapi.kugou.com/yy/index.php?r=play/getdata&hash=9F2F5D02B0E0C70C06E5F0E5E1BDB5B9&platid=4&album_id=undefined&mid=00000000000000000000000000000000",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "https://wwwapi.kugou.com/yy/index.php?r=play/getdata&hash=9F2F5D02B0E0C70C06E5F0E5E1BDB5B9&platid=4&album_id=undefined&mid=00000000000000000000000000000000",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "https://wwwapi.kugou.com/yy/index.php?r=play/getdata&hash=9F2F5D02B0E0C70C06E5F0E5E1BDB5B9&platid=4&album_id=undefined&mid=00000000000000000000000000000000",
-    "headers": []
-   },
-   {
-    "method": "GET",
-    "url": "https://u.y.qq.com/cgi-bin/musicu.fcg?format=json&data={\"req_0\":{\"module\":\"vkey.GetVkeyServer\",\"method\":\"CgiGetVkey\",\"param\":{\"filename\":[\"M800undefined.mp3\"],\"guid\":\"10000\",\"songmid\":[\"001Bbywq2gicae\"],\"songtype\":[0],\"uin\":\"0\",\"loginflag\":1,\"platform\":\"20\"}},\"loginUin\":\"0\",\"comm\":{\"uin\":\"0\",\"format",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://u.y.qq.com/cgi-bin/musicu.fcg?format=json&data={\"req_0\":{\"module\":\"vkey.GetVkeyServer\",\"method\":\"CgiGetVkey\",\"param\":{\"filename\":[\"M500undefined.mp3\"],\"guid\":\"10000\",\"songmid\":[\"001Bbywq2gicae\"],\"songtype\":[0],\"uin\":\"0\",\"loginflag\":1,\"platform\":\"20\"}},\"loginUin\":\"0\",\"comm\":{\"uin\":\"0\",\"format",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://u.y.qq.com/cgi-bin/musicu.fcg?format=json&data={\"req_0\":{\"module\":\"vkey.GetVkeyServer\",\"method\":\"CgiGetVkey\",\"param\":{\"filename\":[\"F000undefined.flac\"],\"guid\":\"10000\",\"songmid\":[\"001Bbywq2gicae\"],\"songtype\":[0],\"uin\":\"0\",\"loginflag\":1,\"platform\":\"20\"}},\"loginUin\":\"0\",\"comm\":{\"uin\":\"0\",\"forma",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://app.c.nf.migu.cn/MIGUM2.0/strategy/listen-url/v2.2?netType=01&resourceType=E&songId=undefined&toneFlag=HQ",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://app.c.nf.migu.cn/MIGUM2.0/strategy/listen-url/v2.2?netType=01&resourceType=E&songId=undefined&toneFlag=PQ",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   },
-   {
-    "method": "GET",
-    "url": "https://app.c.nf.migu.cn/MIGUM2.0/strategy/listen-url/v2.2?netType=01&resourceType=E&songId=undefined&toneFlag=SQ",
-    "headers": [
-     "channel",
-     "uid"
-    ]
-   }
-  ],
-  "searchSource": null,
-  "searchCount": 0,
-  "urlSource": null,
-  "url": null,
-  "error": "no url"
- },
- "a97083435/lxmusic-source:lxmusic-source-main/梓澄公益音源二代v1.2.3.4.5.js": {
-  "ok": false,
-  "inited": {
-   "status": true,
-   "openDevTools": false,
-   "sources": {
-    "kw": {
-     "name": "kw",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k",
-      "320k",
-      "flac"
-     ]
-    },
-    "kg": {
-     "name": "kg",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "tx": {
-     "name": "tx",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "wy": {
-     "name": "wy",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    },
-    "mg": {
-     "name": "mg",
-     "type": "music",
-     "actions": [
-      "musicUrl"
-     ],
-     "qualitys": [
-      "128k"
-     ]
-    }
-   }
-  },
-  "sources": [
-   "kw",
-   "kg",
-   "tx",
-   "wy",
-   "mg"
-  ],
-  "actions": [],
-  "requests": [],
-  "searchSource": null,
-  "searchCount": 0,
-  "urlSource": null,
-  "url": null,
-  "error": "no url"
- },
- "a97083435/lxmusic-source:lxmusic-source-main/聚合API V3(by lerd).js": {
-  "ok": false,
-  "error": "沙箱超时"
- },
- "a97083435/lxmusic-source:lxmusic-source-main/聚合API接口(decrypt).js": {
-  "ok": false,
-  "error": "load: 初始化失败！请检查音源信息",
-  "requests": []
  }
 }
