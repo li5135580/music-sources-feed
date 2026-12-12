@@ -1,14 +1,16 @@
-# 音源实测榜 2026-12-12T00:25:27+0800(score>=60 启用)
-[ 53] off qq       yuafeng_qq       疑似试听  1.67s
-[ 86] ON  kuwo     haitangw_kw      320k  0.69s
-[ 82] ON  kuwo     nxinxz_kw        320k  1.47s
+# 音源实测榜 2026-12-12T12:33:06+0800(score>=60 启用)
+[ 54] off qq       yuafeng_qq       疑似试听  1.64s
+[ 88] ON  kuwo     haitangw_kw      320k  0.44s
+[ 59] off kuwo     nxinxz_kw        疑似试听  0.74s
 [  0] off kuwo     oiapi_kuwo             Nones
-[ 45] off netease  bugpk_163        疑似试听  3.7s
-[  0] off netease  gdstudio               Nones
-[  0] off netease  meting_netease         Nones
+[ 84] ON  netease  meting_netease   320k  1.01s
+[ 72] ON  netease  gdstudio         320k  3.52s
+[ 45] off netease  bugpk_163        疑似试听  3.26s
+[ 50] off lxscript lx:杰翔音乐源-2.4.5         Nones
+[ 50] off lxscript lx:杰翔音乐源-2.4.6         Nones
 [  0] off lxscript lx:Script              Nones
-[  0] off lxscript lx:karpov-lx-source.user.template       Nones
 [  0] off lxscript lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0       Nones
+[  0] off lxscript lx:karpov-lx-source.user.template       Nones
 [  0] off lxscript lx:Huibq_lxmusic源       Nones
 [  0] off lxscript lx:ikun-source         Nones
 [  0] off lxscript lx:monster             Nones
@@ -27,12 +29,10 @@
 [  0] off lxscript lx:juhe                Nones
 [  0] off lxscript lx:sixyin              Nones
 [  0] off lxscript lx:juhe                Nones
-[  0] off lxscript lx:我的会员音源              Nones
-[  0] off lxscript lx:MusicDownloader       Nones
-[  0] off lxscript lx:huibq               Nones
-[  0] off lxscript lx:ikun_latest         Nones
-[  0] off lxscript lx:ikun音源（中国香港服务器）v1.0.1       Nones
-[  0] off lxscript lx:lx-music-source V3.0       Nones
-[  0] off lxscript lx:nya                 Nones
-[  0] off lxscript lx:sixyin1.2.1         Nones
-[  0] off lxscript lx:zhizun              Nones
+[  0] off lxscript lx:杰翔音乐源-2.3.0         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.0         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.1         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.2         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.4         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.7         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.3         Nones
