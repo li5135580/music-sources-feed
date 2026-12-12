@@ -1,7 +1,4 @@
 {
- "13413.kstore.vip": [
-  "https://13413.kstore.vip/lxmusic/changqing.json"
- ],
  "music.163.com": [
   "http://music.163.com/api/cloudsearch/pc",
   "http://music.163.com/api/song/detail",
@@ -142,6 +139,9 @@
   "http://u.y.qq.com/cgi-bin/musicu.fcg",
   "https://u.y.qq.com/cgi-bin/musicu.fcg"
  ],
+ "13413.kstore.vip": [
+  "https://13413.kstore.vip/lxmusic/changqing.json"
+ ],
  "lxmusic.ikunshare.com:9763": [
   "https://lxmusic.ikunshare.com:9763"
  ],
@@ -248,32 +248,6 @@
   "https://api.vsaa.cn/api/music.qishui.vip",
   "https://api.vsaa.cn/api/music.qq"
  ],
- "api.open-meteo.com": [
-  "https://api.open-meteo.com/v1/forecast"
- ],
- "geocoding-api.open-meteo.com": [
-  "https://geocoding-api.open-meteo.com/v1/search"
- ],
- "ip-api.com": [
-  "http://ip-api.com/json/"
- ],
- "api.github.com": [
-  "https://api.github.com/repos/"
- ],
- "q1.qlogo.cn": [
-  "https://q1.qlogo.cn/g"
- ],
- "ws.stream.qqmusic.qq.com": [
-  "http://ws.stream.qqmusic.qq.com",
-  "http://ws.stream.qqmusic.qq.com/",
-  "https://ws.stream.qqmusic.qq.com/"
- ],
- "88.lxmusic.xn": [
-  "https://88.lxmusic.xn"
- ],
- "h5static.kuwo.cn": [
-  "https://h5static.kuwo.cn/www/kw-www/"
- ],
  "qm.qq.com": [
   "https://qm.qq.com/cgi-bin/qm/qr"
  ],
@@ -361,6 +335,32 @@
  "api.xunhuisi.store": [
   "http://api.xunhuisi.store/API/QQMusic/Song.php",
   "https://api.xunhuisi.store/API/QQMusic/Song.php"
+ ],
+ "api.open-meteo.com": [
+  "https://api.open-meteo.com/v1/forecast"
+ ],
+ "geocoding-api.open-meteo.com": [
+  "https://geocoding-api.open-meteo.com/v1/search"
+ ],
+ "ip-api.com": [
+  "http://ip-api.com/json/"
+ ],
+ "api.github.com": [
+  "https://api.github.com/repos/"
+ ],
+ "q1.qlogo.cn": [
+  "https://q1.qlogo.cn/g"
+ ],
+ "ws.stream.qqmusic.qq.com": [
+  "http://ws.stream.qqmusic.qq.com",
+  "http://ws.stream.qqmusic.qq.com/",
+  "https://ws.stream.qqmusic.qq.com/"
+ ],
+ "88.lxmusic.xn": [
+  "https://88.lxmusic.xn"
+ ],
+ "h5static.kuwo.cn": [
+  "https://h5static.kuwo.cn/www/kw-www/"
  ],
  "gitee.com": [
   "https://gitee.com/Myn_1/Mao_Yuna/raw/MYN_update/lx-music/lx-玉宁熙.js",
@@ -522,9 +522,6 @@
   "https://music.bxa241d4.shop",
   "https://music.bxa241d4.shop/api/music/url"
  ],
- "api.v2.sukimon.me:19742": [
-  "https://api.v2.sukimon.me:19742"
- ],
  "api.ikunshare.top:8000": [
   "https://api.ikunshare.top:8000"
  ],
@@ -680,5 +677,8 @@
  ],
  "vip.xg.frp.one:50220": [
   "http://vip.xg.frp.one:50220/api/music"
+ ],
+ "api.v2.sukimon.me:19742": [
+  "https://api.v2.sukimon.me:19742"
  ]
 }
