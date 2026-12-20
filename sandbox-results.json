@@ -52,34 +52,6 @@
   "error": "load: __GDSTUDIO_CONFIG__ is not defined",
   "requests": []
  },
- "ZxwyWebSite/lx-script:lx-script-main/dist/lx-source-script.js": {
-  "ok": false,
-  "inited": null,
-  "sources": [
-   "kw",
-   "wy",
-   "tx",
-   "kg",
-   "mg"
-  ],
-  "actions": [],
-  "requests": [],
-  "searchSource": null,
-  "searchCount": 0,
-  "urlSource": null,
-  "url": null,
-  "error": "no url"
- },
- "ZxwyWebSite/lx-script:lx-script-main/src/index.js": {
-  "ok": false,
-  "error": "load: Cannot use import statement outside a module",
-  "requests": []
- },
- "ZxwyWebSite/lx-script:lx-script-main/src/lx.js": {
-  "ok": false,
-  "error": "load: Unexpected token 'export'",
-  "requests": []
- },
  "LXJ-George666/LXMusic-Yinyuan:LXMusic-Yinyuan-main/Huibq_lxmusic源.js": {
   "ok": false,
   "inited": {
@@ -346,7 +318,7 @@
   "searchSource": null,
   "searchCount": 0,
   "urlSource": "kw",
-  "url": "http://kw-er.kuwo.cn/39a09c257f18c1115de37ec7a38a6abe/6b26b178/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
+  "url": "http://kw-er.kuwo.cn/7c5fdac977527d0d068855979b670374/6b275f44/resource/30106/trackmedia/M5000004Gmy54cGDqK.mp3",
   "alive": {
    "alive": true,
    "status": 206,
@@ -753,6 +725,60 @@
   "url": null,
   "error": "no url"
  },
+ "ZxwyWebSite/lx-script:lx-script-main/dist/lx-source-script.js": {
+  "ok": false,
+  "inited": null,
+  "sources": [
+   "kw",
+   "wy",
+   "tx",
+   "kg",
+   "mg"
+  ],
+  "actions": [],
+  "requests": [],
+  "searchSource": null,
+  "searchCount": 0,
+  "urlSource": null,
+  "url": null,
+  "error": "no url"
+ },
+ "ZxwyWebSite/lx-script:lx-script-main/src/index.js": {
+  "ok": false,
+  "error": "load: Cannot use import statement outside a module",
+  "requests": []
+ },
+ "ZxwyWebSite/lx-script:lx-script-main/src/lx.js": {
+  "ok": false,
+  "error": "load: Unexpected token 'export'",
+  "requests": []
+ },
+ "ZxwyWebSite/lx-source:lx-source-main/src/server/public/lx-custom-source.js": {
+  "ok": false,
+  "inited": {
+   "status": false,
+   "openDevTools": false,
+   "sources": {}
+  },
+  "sources": [],
+  "actions": [],
+  "requests": [
+   {
+    "method": "get",
+    "url": "http://127.0.0.1:1011/",
+    "headers": [
+     "User-Agent",
+     "Accept",
+     "X-LxM-Auth"
+    ]
+   }
+  ],
+  "searchSource": null,
+  "searchCount": 0,
+  "urlSource": null,
+  "url": null,
+  "error": "no url"
+ },
  "a97083435/lxmusic-source:lxmusic-source-main/MusicDownloader.js": {
   "ok": false,
   "inited": {
@@ -1128,8 +1154,7 @@
  },
  "a97083435/lxmusic-source:lxmusic-source-main/lx-music-source V3.0.js": {
   "ok": false,
-  "error": "load: Script execution timed out after 15000ms",
-  "requests": []
+  "error": "沙箱超时"
  },
  "a97083435/lxmusic-source:lxmusic-source-main/nya.js": {
   "ok": false,
@@ -1319,8 +1344,7 @@
  },
  "a97083435/lxmusic-source:lxmusic-source-main/公众号音源2.js": {
   "ok": false,
-  "error": "load: Script execution timed out after 15000ms",
-  "requests": []
+  "error": "沙箱超时"
  },
  "a97083435/lxmusic-source:lxmusic-source-main/小熊猫v1.1.1.js": {
   "ok": false,
@@ -1785,9 +1809,5 @@
   "ok": false,
   "error": "load: 初始化失败！请检查音源信息",
   "requests": []
- },
- "a97083435/lxmusic-source:lxmusic-source-main/聚合v3.js": {
-  "ok": false,
-  "error": "沙箱超时"
  }
 }
