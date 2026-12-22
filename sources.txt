@@ -1,14 +1,14 @@
-# 音源实测榜 2026-12-22T00:24:20+0800(score>=60 启用)
-[ 54] off qq       yuafeng_qq       疑似试听  1.64s
-[ 88] ON  kuwo     haitangw_kw      320k  0.41s
-[ 87] ON  kuwo     nxinxz_kw        320k  0.64s
+# 音源实测榜 2026-12-22T12:31:15+0800(score>=60 启用)
+[ 54] off qq       yuafeng_qq       疑似试听  1.67s
+[ 88] ON  kuwo     haitangw_kw      320k  0.43s
+[ 59] off kuwo     nxinxz_kw        疑似试听  0.75s
 [  0] off kuwo     oiapi_kuwo             Nones
-[ 52] off netease  bugpk_163        疑似试听  1.99s
-[  0] off netease  meting_netease         Nones
-[  0] off netease  gdstudio               Nones
-[  0] off lxscript lx:Script              Nones
+[ 85] ON  netease  meting_netease   320k  0.96s
+[ 72] ON  netease  gdstudio         320k  4.08s
+[ 54] off netease  bugpk_163        疑似试听  1.58s
 [  0] off lxscript lx:karpov-lx-source.user.template       Nones
 [  0] off lxscript lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0       Nones
+[  0] off lxscript lx:Script              Nones
 [  0] off lxscript lx:Huibq_lxmusic源       Nones
 [  0] off lxscript lx:ikun-source         Nones
 [  0] off lxscript lx:monster             Nones
@@ -19,14 +19,10 @@
 [  0] off lxscript lx:肥猫不肥                Nones
 [  0] off lxscript lx:至尊源                 Nones
 [  0] off lxscript lx:LXMUSIC             Nones
+[  0] off lxscript lx:lx-custom-source       Nones
 [  0] off lxscript lx:lx-source-script       Nones
 [  0] off lxscript lx:index               Nones
 [  0] off lxscript lx:lx                  Nones
-[  0] off lxscript lx:lx-custom-source       Nones
-[  0] off lxscript lx:huibq               Nones
-[  0] off lxscript lx:ikun                Nones
-[  0] off lxscript lx:juhe                Nones
-[  0] off lxscript lx:sixyin              Nones
 [  0] off lxscript lx:MusicDownloader       Nones
 [  0] off lxscript lx:huibq               Nones
 [  0] off lxscript lx:ikun_latest         Nones
@@ -36,3 +32,7 @@
 [  0] off lxscript lx:sixyin1.2.1         Nones
 [  0] off lxscript lx:zhizun              Nones
 [  0] off lxscript lx:公众号音源2              Nones
+[  0] off lxscript lx:小熊猫v1.1.1           Nones
+[  0] off lxscript lx:废材公社 内部源            Nones
+[  0] off lxscript lx:梓澄公益音源二代v1.2.3.4.5       Nones
+[  0] off lxscript lx:聚合API V3(by lerd)       Nones
