@@ -24,6 +24,9 @@
   "https://interface.music.163.com/weapi/song/lyric",
   "https://interface.music.163.com/weapi/v1/album/"
  ],
+ "13413.kstore.vip": [
+  "https://13413.kstore.vip/lxmusic/changqing.json"
+ ],
  "github.com": [
   "https://github.com/CharlesPikachu/musicdl/releases/download/keys/baimusic.txt",
   "https://github.com/ELDment/Meting-Agent",
@@ -142,8 +145,28 @@
   "http://u.y.qq.com/cgi-bin/musicu.fcg",
   "https://u.y.qq.com/cgi-bin/musicu.fcg"
  ],
- "13413.kstore.vip": [
-  "https://13413.kstore.vip/lxmusic/changqing.json"
+ "lxmusicapi.onrender.com": [
+  "https://lxmusicapi.onrender.com",
+  "https://lxmusicapi.onrender.com/url/",
+  "https://lxmusicapi.onrender.com/url/kg/",
+  "https://lxmusicapi.onrender.com/url/kw/",
+  "https://lxmusicapi.onrender.com/url/mg/",
+  "https://lxmusicapi.onrender.com/url/tx/",
+  "https://lxmusicapi.onrender.com/url/wy/"
+ ],
+ "api.ikunshare.com": [
+  "http://api.ikunshare.com",
+  "https://api.ikunshare.com",
+  "https://api.ikunshare.com/url"
+ ],
+ "api.music.lerd.dpdns.org": [
+  "https://api.music.lerd.dpdns.org",
+  "https://api.music.lerd.dpdns.org/",
+  "https://api.music.lerd.dpdns.org/kg",
+  "https://api.music.lerd.dpdns.org/kw",
+  "https://api.music.lerd.dpdns.org/mg",
+  "https://api.music.lerd.dpdns.org/tx",
+  "https://api.music.lerd.dpdns.org/wy"
  ],
  "lxmusic.ikunshare.com:9763": [
   "https://lxmusic.ikunshare.com:9763"
@@ -199,57 +222,6 @@
  ],
  "music.xn--z7x900a.live": [
   "http://music.xn--z7x900a.live"
- ],
- "lxmusicapi.onrender.com": [
-  "https://lxmusicapi.onrender.com",
-  "https://lxmusicapi.onrender.com/url/",
-  "https://lxmusicapi.onrender.com/url/kg/",
-  "https://lxmusicapi.onrender.com/url/kw/",
-  "https://lxmusicapi.onrender.com/url/mg/",
-  "https://lxmusicapi.onrender.com/url/tx/",
-  "https://lxmusicapi.onrender.com/url/wy/"
- ],
- "api.ikunshare.com": [
-  "http://api.ikunshare.com",
-  "https://api.ikunshare.com",
-  "https://api.ikunshare.com/url"
- ],
- "api.music.lerd.dpdns.org": [
-  "https://api.music.lerd.dpdns.org",
-  "https://api.music.lerd.dpdns.org/",
-  "https://api.music.lerd.dpdns.org/kg",
-  "https://api.music.lerd.dpdns.org/kw",
-  "https://api.music.lerd.dpdns.org/mg",
-  "https://api.music.lerd.dpdns.org/tx",
-  "https://api.music.lerd.dpdns.org/wy"
- ],
- "music-dl.sayqz.com": [
-  "https://music-dl.sayqz.com/api/"
- ],
- "api.xcvts.cn": [
-  "https://api.xcvts.cn/api/music/migu",
-  "https://api.xcvts.cn/api/music/qq"
- ],
- "api.huibq.com": [
-  "https://api.huibq.com",
-  "https://api.huibq.com/api"
- ],
- "api.lingchuan.com": [
-  "https://api.lingchuan.com",
-  "https://api.lingchuan.com/v1"
- ],
- "music.haitangw.cc": [
-  "https://music.haitangw.cc/kgqq/kg.php",
-  "https://music.haitangw.cc/kgqq/qq.php",
-  "https://music.haitangw.cc/kgqq1/kg.php",
-  "https://music.haitangw.cc/music/kw.php",
-  "https://music.haitangw.cc/music/wy_song_kw.php",
-  "https://music.haitangw.cc/musicapi/mg.php"
- ],
- "api.vsaa.cn": [
-  "http://api.vsaa.cn/api/music.qishui.vip",
-  "https://api.vsaa.cn/api/music.qishui.vip",
-  "https://api.vsaa.cn/api/music.qq"
  ],
  "qm.qq.com": [
   "https://qm.qq.com/cgi-bin/qm/qr"
@@ -314,6 +286,11 @@
   "https://zrcdy.dpdns.org/lx/xinghai-music-source.js",
   "https://zrcdy.dpdns.org/xinghai-music-source.js"
  ],
+ "api.vsaa.cn": [
+  "http://api.vsaa.cn/api/music.qishui.vip",
+  "https://api.vsaa.cn/api/music.qishui.vip",
+  "https://api.vsaa.cn/api/music.qq"
+ ],
  "mobi.kuwo.cn": [
   "http://mobi.kuwo.cn/mobi.s",
   "https://mobi.kuwo.cn/mobi.s"
@@ -322,6 +299,14 @@
   "https://musicserver.haitangw.cc/v1",
   "https://musicserver.haitangw.cc/v1/",
   "https://musicserver.haitangw.cc/v1/music/resolve-url"
+ ],
+ "music.haitangw.cc": [
+  "https://music.haitangw.cc/kgqq/kg.php",
+  "https://music.haitangw.cc/kgqq/qq.php",
+  "https://music.haitangw.cc/kgqq1/kg.php",
+  "https://music.haitangw.cc/music/kw.php",
+  "https://music.haitangw.cc/music/wy_song_kw.php",
+  "https://music.haitangw.cc/musicapi/mg.php"
  ],
  "www.kugou.com": [
   "https://www.kugou.com/",
@@ -340,25 +325,20 @@
   "http://api.xunhuisi.store/API/QQMusic/Song.php",
   "https://api.xunhuisi.store/API/QQMusic/Song.php"
  ],
- "api.open-meteo.com": [
-  "https://api.open-meteo.com/v1/forecast"
+ "music-dl.sayqz.com": [
+  "https://music-dl.sayqz.com/api/"
  ],
- "geocoding-api.open-meteo.com": [
-  "https://geocoding-api.open-meteo.com/v1/search"
+ "api.xcvts.cn": [
+  "https://api.xcvts.cn/api/music/migu",
+  "https://api.xcvts.cn/api/music/qq"
  ],
- "ip-api.com": [
-  "http://ip-api.com/json/"
+ "api.huibq.com": [
+  "https://api.huibq.com",
+  "https://api.huibq.com/api"
  ],
- "api.github.com": [
-  "https://api.github.com/repos/"
- ],
- "q1.qlogo.cn": [
-  "https://q1.qlogo.cn/g"
- ],
- "ws.stream.qqmusic.qq.com": [
-  "http://ws.stream.qqmusic.qq.com",
-  "http://ws.stream.qqmusic.qq.com/",
-  "https://ws.stream.qqmusic.qq.com/"
+ "api.lingchuan.com": [
+  "https://api.lingchuan.com",
+  "https://api.lingchuan.com/v1"
  ],
  "88.lxmusic.xn": [
   "https://88.lxmusic.xn"
@@ -387,6 +367,26 @@
  ],
  "api.xinghai-backend.cn": [
   "https://api.xinghai-backend.cn/migu"
+ ],
+ "api.open-meteo.com": [
+  "https://api.open-meteo.com/v1/forecast"
+ ],
+ "geocoding-api.open-meteo.com": [
+  "https://geocoding-api.open-meteo.com/v1/search"
+ ],
+ "ip-api.com": [
+  "http://ip-api.com/json/"
+ ],
+ "api.github.com": [
+  "https://api.github.com/repos/"
+ ],
+ "q1.qlogo.cn": [
+  "https://q1.qlogo.cn/g"
+ ],
+ "ws.stream.qqmusic.qq.com": [
+  "http://ws.stream.qqmusic.qq.com",
+  "http://ws.stream.qqmusic.qq.com/",
+  "https://ws.stream.qqmusic.qq.com/"
  ],
  "example.com": [
   "https://example.com/song.flac"
@@ -531,6 +531,9 @@
  "api.qishui.com": [
   "https://api.qishui.com/luna/h5/track"
  ],
+ "api.ikunshare.top:8000": [
+  "https://api.ikunshare.top:8000"
+ ],
  "yinyue.haitangw.net": [
   "http://yinyue.haitangw.net/kg/kg_song_kw.php",
   "http://yinyue.haitangw.net/mg/migu.php",
@@ -539,9 +542,6 @@
  "img1.kwcdn.kuwo.cn": [
   "https://img1.kwcdn.kuwo.cn",
   "https://img1.kwcdn.kuwo.cn/star/starheads/500/"
- ],
- "api.ikunshare.top:8000": [
-  "https://api.ikunshare.top:8000"
  ],
  "msearch.kugou.com": [
   "http://msearch.kugou.com/api/v3/search/album"
