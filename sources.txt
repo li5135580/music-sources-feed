@@ -1,13 +1,13 @@
-# 音源实测榜 2026-12-29T00:45:26+0800(score>=60 启用)
-[  0] off qq       yuafeng_qq             Nones
-[ 88] ON  kuwo     haitangw_kw      320k  0.44s
-[ 87] ON  kuwo     nxinxz_kw        320k  0.62s
+# 音源实测榜 2026-12-29T12:43:37+0800(score>=60 启用)
+[ 53] off qq       yuafeng_qq       疑似试听  1.76s
+[ 88] ON  kuwo     haitangw_kw      320k  0.45s
+[ 57] off kuwo     nxinxz_kw        疑似试听  1.09s
 [  0] off kuwo     oiapi_kuwo             Nones
-[ 54] off netease  bugpk_163        疑似试听  1.52s
+[ 76] ON  netease  gdstudio         320k  2.38s
+[ 45] off netease  bugpk_163        疑似试听  3.23s
 [  0] off netease  meting_netease         Nones
-[  0] off netease  gdstudio               Nones
 [  0] off lxscript lx:Script              Nones
-[  0] off lxscript lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0       Nones
+[  0] off lxscript lx:karpov-lx-source.user.template       Nones
 [  0] off lxscript lx:lx-source-script       Nones
 [  0] off lxscript lx:index               Nones
 [  0] off lxscript lx:lx                  Nones
@@ -20,19 +20,19 @@
 [  0] off lxscript lx:聚合API接口             Nones
 [  0] off lxscript lx:肥猫不肥                Nones
 [  0] off lxscript lx:至尊源                 Nones
+[  0] off lxscript lx:洛雪音乐自定义音源-基于GD音乐台-v1.0.0       Nones
 [  0] off lxscript lx:lx-custom-source       Nones
-[  0] off lxscript lx:karpov-lx-source.user.template       Nones
-[  0] off lxscript lx:juhe                Nones
 [  0] off lxscript lx:huibq               Nones
 [  0] off lxscript lx:ikun                Nones
 [  0] off lxscript lx:juhe                Nones
 [  0] off lxscript lx:sixyin              Nones
-[  0] off lxscript lx:我的会员音源              Nones
-[  0] off lxscript lx:HYWmusic_beta_公益测试 v0.74.0       Nones
-[  0] off lxscript lx:K×H测试 v1.7.17       Nones
-[  0] off lxscript lx:墨澜聚合音源 v2.2.0       Nones
-[  0] off lxscript lx:星海音乐源 v2.3.11       Nones
-[  0] off lxscript lx:MusicDownloader       Nones
-[  0] off lxscript lx:huibq               Nones
-[  0] off lxscript lx:ikun_latest         Nones
-[  0] off lxscript lx:ikun音源（中国香港服务器）v1.0.1       Nones
+[  0] off lxscript lx:juhe                Nones
+[  0] off lxscript lx:杰翔音乐源-2.3.0         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.0         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.1         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.2         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.4         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.5         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.6         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.7         Nones
+[  0] off lxscript lx:杰翔音乐源-2.4.3         Nones
