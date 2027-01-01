@@ -1,25 +1,4 @@
 {
- "music.163.com": [
-  "http://music.163.com/api/cloudsearch/pc",
-  "http://music.163.com/api/song/enhance/player/url",
-  "http://music.163.com/api/song/lyric",
-  "http://music.163.com/api/v1/album/",
-  "http://music.163.com/api/v1/artist/",
-  "https://music.163.com/",
-  "https://music.163.com/api/cloudsearch/pc",
-  "https://music.163.com/api/search/",
-  "https://music.163.com/api/song/enhance/player/url",
-  "https://music.163.com/song",
-  "https://music.163.com/song/media/outer/url",
-  "https://music.163.com/weapi/w/nuser/account/get"
- ],
- "interface.music.163.com": [
-  "https://interface.music.163.com/eapi/song/enhance/download/url/v1",
-  "https://interface.music.163.com/eapi/song/enhance/player/url/v1"
- ],
- "13413.kstore.vip": [
-  "https://13413.kstore.vip/lxmusic/changqing.json"
- ],
  "github.com": [
   "https://github.com/CharlesPikachu/musicdl/releases/download/keys/baimusic.txt",
   "https://github.com/ELDment/Meting-Agent",
@@ -34,6 +13,7 @@
   "https://github.com/listen1/listen1_chrome_extension/blob/master/js/provider/migu.js",
   "https://github.com/listen1/listen1_chrome_extension/blob/master/js/provider/qq.js",
   "https://github.com/lxmusics/lx-music-api-server",
+  "https://github.com/lyswhut/lx-music-desktop/blob/master/src/renderer/utils/musicSdk/kg/lyric.js",
   "https://github.com/metowolf/Meting",
   "https://github.com/pdone/lx-music-source"
  ],
@@ -51,6 +31,7 @@
  "mobilecdn.kugou.com": [
   "http://mobilecdn.kugou.com/api/v3/album/song",
   "http://mobilecdn.kugou.com/api/v3/search/song",
+  "http://mobilecdn.kugou.com/api/v3/search/special",
   "http://mobilecdn.kugou.com/api/v3/singer/song",
   "http://mobilecdn.kugou.com/api/v3/special/song"
  ],
@@ -74,7 +55,8 @@
   "https://trackercdn.kugou.com/i/v2/"
  ],
  "lyrics.kugou.com": [
-  "http://lyrics.kugou.com/download"
+  "http://lyrics.kugou.com/download",
+  "http://lyrics.kugou.com/search"
  ],
  "www.kuwo.cn": [
   "http://www.kuwo.cn/",
@@ -97,11 +79,30 @@
   "https://m.kuwo.cn/newh5/singles/songinfoandlrc",
   "https://m.kuwo.cn/newh5app/api/mobile/v1/music/src/"
  ],
+ "music.163.com": [
+  "http://music.163.com/api/cloudsearch/pc",
+  "http://music.163.com/api/song/detail",
+  "http://music.163.com/api/song/enhance/player/url",
+  "http://music.163.com/api/song/lyric",
+  "http://music.163.com/api/v1/album/",
+  "http://music.163.com/api/v1/artist/",
+  "https://music.163.com",
+  "https://music.163.com/",
+  "https://music.163.com/api/cloudsearch/pc",
+  "https://music.163.com/api/search/",
+  "https://music.163.com/api/song/detail/",
+  "https://music.163.com/api/song/enhance/player/url",
+  "https://music.163.com/api/v3/playlist/detail",
+  "https://music.163.com/song",
+  "https://music.163.com/song/media/outer/url",
+  "https://music.163.com/weapi/w/nuser/account/get"
+ ],
  "p3.music.126.net": [
   "https://p3.music.126.net/"
  ],
  "y.qq.com": [
   "http://y.qq.com",
+  "https://y.qq.com",
   "https://y.qq.com/",
   "https://y.qq.com/music/photo_new/T001R",
   "https://y.qq.com/music/photo_new/T002R",
@@ -109,21 +110,35 @@
   "https://y.qq.com/n/yqq/playlist"
  ],
  "c.y.qq.com": [
+  "http://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric_new.fcg",
   "https://c.y.qq.com/base/fcgi-bin/fcg_global_comment_h5.fcg",
   "https://c.y.qq.com/fav/fcgi-bin/fcg_get_profile_order_asset.fcg",
   "https://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric_new.fcg",
   "https://c.y.qq.com/qzone/fcg-bin/fcg_ucc_getcdinfo_byids_cp.fcg",
   "https://c.y.qq.com/rsc/fcgi-bin/fcg_get_profile_homepage.fcg",
   "https://c.y.qq.com/soso/fcgi-bin/client_search_cp",
+  "https://c.y.qq.com/splcloud/fcgi-bin/fcg_get_diss_by_tag.fcg",
+  "https://c.y.qq.com/splcloud/fcgi-bin/fcg_get_diss_tag_conf.fcg",
   "https://c.y.qq.com/v8/fcg-bin/fcg_play_single_song.fcg",
   "https://c.y.qq.com/v8/fcg-bin/fcg_v8_album_detail_cp.fcg",
   "https://c.y.qq.com/v8/fcg-bin/fcg_v8_playlist_cp.fcg"
  ],
  "y.gtimg.cn": [
-  "https://y.gtimg.cn/music/photo_new/T002R"
+  "https://y.gtimg.cn/music/photo_new/T002R",
+  "https://y.gtimg.cn/music/photo_new/T002R800x800M000"
  ],
  "u.y.qq.com": [
+  "http://u.y.qq.com/cgi-bin/musicu.fcg",
   "https://u.y.qq.com/cgi-bin/musicu.fcg"
+ ],
+ "interface.music.163.com": [
+  "https://interface.music.163.com/eapi/song/enhance/download/url/v1",
+  "https://interface.music.163.com/eapi/song/enhance/player/url/v1",
+  "https://interface.music.163.com/weapi/song/lyric",
+  "https://interface.music.163.com/weapi/v1/album/"
+ ],
+ "13413.kstore.vip": [
+  "https://13413.kstore.vip/lxmusic/changqing.json"
  ],
  "lxmusic.ikunshare.com:9763": [
   "https://lxmusic.ikunshare.com:9763"
@@ -134,6 +149,7 @@
   "https://nmobi.kuwo.cn/mobi.s"
  ],
  "gateway.kugou.com": [
+  "https://gateway.kugou.com/v2/get_res_privilege/lite",
   "https://gateway.kugou.com/v5/url"
  ],
  "md.khkj.xyz": [
@@ -153,8 +169,12 @@
   "https://interface3.music.163.com/eapi/song/enhance/player/url/v1"
  ],
  "music.migu.cn": [
+  "http://music.migu.cn",
   "https://music.migu.cn/",
   "https://music.migu.cn/v3/api/music/audioPlayer/getPlayInfo",
+  "https://music.migu.cn/v3/api/music/audioPlayer/songs",
+  "https://music.migu.cn/v3/music/artist/",
+  "https://music.migu.cn/v3/music/playlist/",
   "https://music.migu.cn/v3/music/song/"
  ],
  "api.leobba.cn": [
@@ -169,49 +189,6 @@
  ],
  "music.xn--z7x900a.live": [
   "http://music.xn--z7x900a.live"
- ],
- "lxmusicapi.onrender.com": [
-  "https://lxmusicapi.onrender.com",
-  "https://lxmusicapi.onrender.com/url/tx/",
-  "https://lxmusicapi.onrender.com/url/wy/"
- ],
- "api.ikunshare.com": [
-  "https://api.ikunshare.com"
- ],
- "api.music.lerd.dpdns.org": [
-  "https://api.music.lerd.dpdns.org",
-  "https://api.music.lerd.dpdns.org/",
-  "https://api.music.lerd.dpdns.org/kg",
-  "https://api.music.lerd.dpdns.org/kw",
-  "https://api.music.lerd.dpdns.org/mg",
-  "https://api.music.lerd.dpdns.org/tx",
-  "https://api.music.lerd.dpdns.org/wy"
- ],
- "music-dl.sayqz.com": [
-  "https://music-dl.sayqz.com/api/"
- ],
- "api.xcvts.cn": [
-  "https://api.xcvts.cn/api/music/migu",
-  "https://api.xcvts.cn/api/music/qq"
- ],
- "api.huibq.com": [
-  "https://api.huibq.com",
-  "https://api.huibq.com/api"
- ],
- "api.lingchuan.com": [
-  "https://api.lingchuan.com",
-  "https://api.lingchuan.com/v1"
- ],
- "music.haitangw.cc": [
-  "https://music.haitangw.cc/kgqq/kg.php",
-  "https://music.haitangw.cc/kgqq1/kg.php",
-  "https://music.haitangw.cc/music/kw.php",
-  "https://music.haitangw.cc/music/wy_song_kw.php",
-  "https://music.haitangw.cc/musicapi/mg.php"
- ],
- "api.vsaa.cn": [
-  "http://api.vsaa.cn/api/music.qishui.vip",
-  "https://api.vsaa.cn/api/music.qishui.vip"
  ],
  "qm.qq.com": [
   "https://qm.qq.com/cgi-bin/qm/qr"
@@ -240,6 +217,14 @@
   "https://cyapi.top/API/kugou_music.php",
   "https://cyapi.top/API/netease.php",
   "https://cyapi.top/API/qq_music.php"
+ ],
+ "lxmusicapi.onrender.com": [
+  "https://lxmusicapi.onrender.com",
+  "https://lxmusicapi.onrender.com/url/kg/",
+  "https://lxmusicapi.onrender.com/url/kw/",
+  "https://lxmusicapi.onrender.com/url/mg/",
+  "https://lxmusicapi.onrender.com/url/tx/",
+  "https://lxmusicapi.onrender.com/url/wy/"
  ],
  "tang.api.s01s.cn": [
   "https://tang.api.s01s.cn/music_open_api.php"
@@ -272,7 +257,21 @@
  "zrcdy.dpdns.org": [
   "https://zrcdy.dpdns.org/lx/api/",
   "https://zrcdy.dpdns.org/lx/api/api.php",
-  "https://zrcdy.dpdns.org/lx/xinghai-music-source.js"
+  "https://zrcdy.dpdns.org/lx/xinghai-music-source.js",
+  "https://zrcdy.dpdns.org/xinghai-music-source.js"
+ ],
+ "api.vsaa.cn": [
+  "http://api.vsaa.cn/api/music.qishui.vip",
+  "https://api.vsaa.cn/api/music.qishui.vip"
+ ],
+ "api.music.lerd.dpdns.org": [
+  "https://api.music.lerd.dpdns.org",
+  "https://api.music.lerd.dpdns.org/",
+  "https://api.music.lerd.dpdns.org/kg",
+  "https://api.music.lerd.dpdns.org/kw",
+  "https://api.music.lerd.dpdns.org/mg",
+  "https://api.music.lerd.dpdns.org/tx",
+  "https://api.music.lerd.dpdns.org/wy"
  ],
  "mobi.kuwo.cn": [
   "http://mobi.kuwo.cn/mobi.s",
@@ -283,11 +282,19 @@
   "https://musicserver.haitangw.cc/v1/",
   "https://musicserver.haitangw.cc/v1/music/resolve-url"
  ],
+ "music.haitangw.cc": [
+  "https://music.haitangw.cc/kgqq/kg.php",
+  "https://music.haitangw.cc/kgqq1/kg.php",
+  "https://music.haitangw.cc/music/kw.php",
+  "https://music.haitangw.cc/music/wy_song_kw.php",
+  "https://music.haitangw.cc/musicapi/mg.php"
+ ],
  "www.kugou.com": [
   "https://www.kugou.com/",
   "https://www.kugou.com/song/"
  ],
  "source.shiqianjiang.cn": [
+  "https://source.shiqianjiang.cn/api/music",
   "https://source.shiqianjiang.cn/api/music/url"
  ],
  "music.lzmhhh.com": [
@@ -296,6 +303,9 @@
  ],
  "api.xunhuisi.store": [
   "https://api.xunhuisi.store/API/QQMusic/Song.php"
+ ],
+ "api.ikunshare.com": [
+  "https://api.ikunshare.com"
  ],
  "api.open-meteo.com": [
   "https://api.open-meteo.com/v1/forecast"
@@ -315,11 +325,20 @@
  "ws.stream.qqmusic.qq.com": [
   "https://ws.stream.qqmusic.qq.com/"
  ],
- "88.lxmusic.xn": [
-  "https://88.lxmusic.xn"
+ "music-dl.sayqz.com": [
+  "https://music-dl.sayqz.com/api/"
  ],
- "h5static.kuwo.cn": [
-  "https://h5static.kuwo.cn/www/kw-www/"
+ "api.xcvts.cn": [
+  "https://api.xcvts.cn/api/music/migu",
+  "https://api.xcvts.cn/api/music/qq"
+ ],
+ "api.huibq.com": [
+  "https://api.huibq.com",
+  "https://api.huibq.com/api"
+ ],
+ "api.lingchuan.com": [
+  "https://api.lingchuan.com",
+  "https://api.lingchuan.com/v1"
  ],
  "gitee.com": [
   "https://gitee.com/Myn_1/Mao_Yuna/raw/MYN_update/lx-music/lx-玉宁熙.js",
@@ -327,6 +346,9 @@
  ],
  "ynx.de5.net": [
   "http://ynx.de5.net/API/lx-ynx.php"
+ ],
+ "88.lxmusic.xn": [
+  "https://88.lxmusic.xn"
  ],
  "api.liuyunidc.cn": [
   "http://api.liuyunidc.cn/baimusic/",
@@ -340,6 +362,9 @@
  ],
  "api.xinghai-backend.cn": [
   "https://api.xinghai-backend.cn/migu"
+ ],
+ "h5static.kuwo.cn": [
+  "https://h5static.kuwo.cn/www/kw-www/"
  ],
  "example.com": [
   "https://example.com/song.flac"
@@ -384,30 +409,6 @@
  "metingapi.nanorocky.top": [
   "https://metingapi.nanorocky.top/"
  ],
- "api.chksz.com": [
-  "https://api.chksz.com",
-  "https://api.chksz.com/api/163_music",
-  "https://api.chksz.com/api/qq_music"
- ],
- "yy1.zddyr.top": [
-  "https://yy1.zddyr.top/lx/api/",
-  "https://yy1.zddyr.top/lx/api/token.php"
- ],
- "api.ygking.cn": [
-  "https://api.ygking.cn/api/song/url"
- ],
- "api.canxiang.cn": [
-  "https://api.canxiang.cn/api/wyymusic"
- ],
- "api.xinghai.com": [
-  "https://api.xinghai.com/lx/api/"
- ],
- "api.ikunshare.top:8000": [
-  "https://api.ikunshare.top:8000"
- ],
- "m-api.ceseet.me": [
-  "https://m-api.ceseet.me"
- ],
  "yy.kxwa.top": [
   "https://yy.kxwa.top/lx/api/"
  ],
@@ -433,12 +434,98 @@
  "api.qishui.com": [
   "https://api.qishui.com/luna/h5/track"
  ],
+ "api.ygking.cn": [
+  "https://api.ygking.cn/api/song/url"
+ ],
+ "api.canxiang.cn": [
+  "https://api.canxiang.cn/api/wyymusic"
+ ],
+ "api.xinghai.com": [
+  "https://api.xinghai.com/lx/api/"
+ ],
  "anymatch.kuwo.cn": [
   "http://anymatch.kuwo.cn/mobi.s"
  ],
  "img1.kwcdn.kuwo.cn": [
   "https://img1.kwcdn.kuwo.cn",
   "https://img1.kwcdn.kuwo.cn/star/starheads/500/"
+ ],
+ "api.ikunshare.top:8000": [
+  "https://api.ikunshare.top:8000"
+ ],
+ "m-api.ceseet.me": [
+  "https://m-api.ceseet.me"
+ ],
+ "api.chksz.com": [
+  "https://api.chksz.com",
+  "https://api.chksz.com/api/163_music",
+  "https://api.chksz.com/api/qq_music"
+ ],
+ "yy1.zddyr.top": [
+  "https://yy1.zddyr.top/lx/api/",
+  "https://yy1.zddyr.top/lx/api/token.php"
+ ],
+ "songsearch.kugou.com": [
+  "https://songsearch.kugou.com/song_search_v2"
+ ],
+ "msearch.kugou.com": [
+  "http://msearch.kugou.com/api/v3/search/album"
+ ],
+ "mobilecdnbj.kugou.com": [
+  "http://mobilecdnbj.kugou.com/api/v3/rank/list",
+  "http://mobilecdnbj.kugou.com/api/v3/rank/song"
+ ],
+ "t.kugou.com": [
+  "http://t.kugou.com/command/"
+ ],
+ "www2.kugou.kugou.com": [
+  "http://www2.kugou.kugou.com/apps/kucodeAndShare/app/"
+ ],
+ "fastly.jsdelivr.net": [
+  "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaogou.js",
+  "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaomi.js",
+  "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaoqiu.js",
+  "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaowo.js",
+  "https://fastly.jsdelivr.net/gh/Huibq/keep-alive/Music_Free/xiaoyun.js"
+ ],
+ "m.music.migu.cn": [
+  "http://m.music.migu.cn/v3",
+  "https://m.music.migu.cn",
+  "https://m.music.migu.cn/",
+  "https://m.music.migu.cn/migu/l/",
+  "https://m.music.migu.cn/migu/remoting/cms_album_detail_tag",
+  "https://m.music.migu.cn/migu/remoting/cms_album_song_list_tag"
+ ],
+ "cdnmusic.migu.cn": [
+  "https://cdnmusic.migu.cn/tycms_picture/20/02/36/20020512065402_360x360_2997.png",
+  "https://cdnmusic.migu.cn/tycms_picture/20/04/99/200408163640868_360x360_6587.png",
+  "https://cdnmusic.migu.cn/tycms_picture/20/04/99/200408163702795_360x360_1614.png",
+  "https://cdnmusic.migu.cn/tycms_picture/20/05/136/200515161848938_360x360_673.png",
+  "https://cdnmusic.migu.cn/tycms_picture/20/08/231/200818095104122_327x327_4971.png"
+ ],
+ "i.y.qq.com": [
+  "http://i.y.qq.com/qzone/fcg-bin/fcg_ucc_getcdinfo_byids_cp.fcg"
+ ],
+ "img4.kuwo.cn": [
+  "https://img4.kuwo.cn/star/albumcover/1080"
+ ],
+ "wapi.kuwo.cn": [
+  "http://wapi.kuwo.cn/api/pc/bang/list",
+  "http://wapi.kuwo.cn/api/pc/classify/playlist/getTagList",
+  "http://wapi.kuwo.cn/api/pc/classify/playlist/getTagPlayList",
+  "https://wapi.kuwo.cn/api/pc/classify/playlist/getRcmPlayList"
+ ],
+ "kbangserver.kuwo.cn": [
+  "http://kbangserver.kuwo.cn/ksong.s"
+ ],
+ "nplserver.kuwo.cn": [
+  "http://nplserver.kuwo.cn/pl.svc"
+ ],
+ "mobileinterfaces.kuwo.cn": [
+  "http://mobileinterfaces.kuwo.cn/er.s"
+ ],
+ "y.music.163.com": [
+  "https://y.music.163.com/"
  ],
  "api2.vsaa.cn": [
   "https://api2.vsaa.cn/user/register"
@@ -454,14 +541,8 @@
  "api.mmp.cc": [
   "https://api.mmp.cc/api/kuwo"
  ],
- "m.music.migu.cn": [
-  "https://m.music.migu.cn/"
- ],
  "c.musicapp.migu.cn": [
   "https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/resourceinfo.do"
- ],
- "songsearch.kugou.com": [
-  "https://songsearch.kugou.com/song_search_v2"
  ],
  "music.douyin.com": [
   "https://music.douyin.com/qishui/share/track"
@@ -523,5 +604,8 @@
  ],
  "api.yuafeng.com": [
   "https://api.yuafeng.com/kg"
+ ],
+ "music.ikun0014.top": [
+  "https://music.ikun0014.top"
  ]
 }
